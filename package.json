@@ -1,0 +1,43 @@
+{
+  "name": "rin-local-cashier-app",
+  "version": "1.0.0",
+  "description": "Local cashier app",
+  "keywords": [
+    "cashier"
+  ],
+  "homepage": "https://github.com/Rusty-Boi/RIN-local-cashier-app#readme",
+  "bugs": {
+    "url": "https://github.com/Rusty-Boi/RIN-local-cashier-app/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rusty-Boi/RIN-local-cashier-app.git"
+  },
+  "license": "ISC",
+  "author": "Rusty-Boi",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "frontend": "cd frontend && npm run dev",
+    "backend": "node backend/server.js",
+    "electron": "electron electron/main.js",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\" \"wait-on http://localhost:5173 && npm run electron\""
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.2.1",
+    "axios": "^1.13.6",
+    "better-sqlite3": "^12.6.2",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "lucide-react": "^0.576.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "electron": "^40.6.1",
+    "electron-rebuild": "^3.2.9",
+    "wait-on": "^9.0.4"
+  }
+}
